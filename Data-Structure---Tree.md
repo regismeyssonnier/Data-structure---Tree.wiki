@@ -1,6 +1,8 @@
-Welcome to the Segment-tree wiki!
+Welcome to the Data Structure - Tree wiki!
 
-Segment tree
+Segment tree, Bit tree(Fenwick tree)
+
+The code is ready.
 
 Use addmin and minimum to find the minimum of a range.
 
