@@ -15,4 +15,4 @@ and decompress enc.txt to dec.txt
 
 you can change the name of the file.
 
-Compress fast file between 10ko and 200ko !!!!
+Compress fast file between 10ko and 200ko any type of files !!!!
