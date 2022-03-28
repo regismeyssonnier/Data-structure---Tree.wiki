@@ -18,6 +18,7 @@ you can change the name of the file.
 Compress fast file between 10ko and 200ko any type of files !!!!
 
 ----------------------------------------------------
+## Compression /Decompression library
 
 Use ## Huffmanusedll.cpp to see an example how to use the dll huffmandll.dll
 
