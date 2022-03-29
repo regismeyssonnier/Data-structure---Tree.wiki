@@ -23,3 +23,10 @@ Compress fast file between 10ko and 200ko any type of files !!!!
 Use ## Huffmanusedll.cpp to see an example how to use the dll huffmandll.dll
 
 Change the path in the file for the include od Huffmanlibrary.h or for the pragmalib directive
+
+---------------------------------------------------
+## Build the dll
+
+You can use the dll in the repository or
+
+Use ### HuffmanLibrary.h and ### HuffmanLibrary.cpp
