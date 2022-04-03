@@ -9,4 +9,8 @@ Chose a path and a destination and add the name of the file to the destination p
 
 Same for decompression !!!
 
+You can now select different of compression like huffman or lzw.
+
+There is different way to compress and decompress them with the same way for compress and decompress.
+
 Try it !!!!!!!!
