@@ -1,4 +1,4 @@
-## with CompCecompression.cpp
+## with CompDecompression.cpp
 
 You can compress and decompress with LZW .
 
