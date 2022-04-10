@@ -1,6 +1,6 @@
 # # 2 SAT
 
-(bvna)^(navnb)^(avc)^(nbvnc)^(avd) == (x2 ∨ ¬x1)∧(¬x1 ∨ ¬x2)∧(x1 ∨ x3)∧(¬x2 ∨ ¬x3)∧(x1 ∨ x4)
+    (bvna)^(navnb)^(avc)^(nbvnc)^(avd) == (x2 ∨ ¬x1)∧(¬x1 ∨ ¬x2)∧(x1 ∨ x3)∧(¬x2 ∨ ¬x3)∧(x1 ∨ x4)
 
 
 1 to n =  negative n to 2*n positive term.
