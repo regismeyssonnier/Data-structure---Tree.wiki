@@ -14,12 +14,12 @@
 ***
 
 _with **huffmanbin.cpp**_
+```c++
+    Compress text.txt in enc.txt
 
-Compress text.txt in enc.txt
-
-and decompress enc.txt to dec.txt
-
-you can change the name of the file.
+    and decompress enc.txt to dec.txt
+```
+You can change the **name** of the file.
 
 Compress fast file between 10ko and 200ko any type of files !!!!
 
