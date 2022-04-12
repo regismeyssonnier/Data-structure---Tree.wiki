@@ -1,14 +1,23 @@
 ## 2 SAT
 
 ## 1. ⚰️  The function
-
+```c++
     (bvna)^(navnb)^(avc)^(nbvnc)^(avd) == (x2 ∨ ¬x1)∧(¬x1 ∨ ¬x2)∧(x1 ∨ x3)∧(¬x2 ∨ ¬x3)∧(x1 ∨ x4)
 
+```
+The letter are numbered,  1 to n =  negative n to 2*n positive term.
 
-1 to n =  negative n to 2*n positive term.
-
+In SAT with 4 variables :
+```c++
+     na have the place 1 and a 5
+     nb have the place 2 and b 6
+     na have the place 3 and a 7
+     na have the place 4 and a 8
+```
 
 ## 2. 📈  The graph 👍 
+
+This is the **graph** represented in an _**adjacency list**_.
 
 ```c++
     i : 1 = 7 8
@@ -30,6 +39,7 @@
 
 ## 3. 🍇  Strongly connected components
 
+This the _**strongly connected components**_ of the graph 💯 
 ```c++
     8
 
@@ -50,6 +60,8 @@
     6 1 ^ 1 2 ^ 5 7 ^ 2 3 ^ 5 8 ^
 ```
 ## 4. 🧾 Final result:
+
+This the output verified by 2 methods 👍 
 ```c++
     TRUE
 
