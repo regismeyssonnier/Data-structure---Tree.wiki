@@ -1,8 +1,8 @@
 Codage de huffman
 
-Text : 116848 bits huffman 1096 bits
+    Text : 116848 bits huffman 1096 bits
 
- soit 99.062% compression
+     soit 99.062% compression
 
 ## with huffman.cpp
 
@@ -20,7 +20,7 @@ Compress fast file between 10ko and 200ko any type of files !!!!
 ----------------------------------------------------
 ## Compression /Decompression library
 
-Use ## Huffmanusedll.cpp to see an example how to use the dll huffmandll.dll
+Use **Huffmanusedll.cpp** to see an example how to use the _**dll huffmandll.dll**_
 
 Change the path in the file for the include od Huffmanlibrary.h or for the pragmalib directive
 
@@ -29,4 +29,4 @@ Change the path in the file for the include od Huffmanlibrary.h or for the pragm
 
 You can use the dll in the repository or
 
-Use ### HuffmanLibrary.h and ### HuffmanLibrary.cpp
+Use **HuffmanLibrary.h** and **HuffmanLibrary.cpp**
