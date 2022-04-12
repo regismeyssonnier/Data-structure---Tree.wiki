@@ -1,4 +1,4 @@
-## 1. Codage de huffman
+## 1. Codage de huffman 🤗 
 
 Give the Huffman coding only with **huffman.cpp**
 
@@ -8,7 +8,7 @@ Give the Huffman coding only with **huffman.cpp**
 
  
 
-## 2. Huffman file
+## 2. Huffman file 👨‍💻 
 
 
 _with **huffmanbin.cpp**_
