@@ -1,6 +1,6 @@
 ## 2 SAT
 
-## 1. ⚰️  The function
+## 1. 👨‍💻 The function
 ```c++
     (bvna)^(navnb)^(avc)^(nbvnc)^(avd) == (x2 ∨ ¬x1)∧(¬x1 ∨ ¬x2)∧(x1 ∨ x3)∧(¬x2 ∨ ¬x3)∧(x1 ∨ x4)
 
