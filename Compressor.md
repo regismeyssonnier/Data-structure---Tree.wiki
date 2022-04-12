@@ -1,8 +1,8 @@
-### 1. Use the Huffmandll.dll
+### 1. Use Compressor
 ***
 
 
-It's a software with an interface for the huffmandll.dll.
+It's a software with an interface for the _**huffmandll.dll**_.
 
 ![Sans titre](https://user-images.githubusercontent.com/67794100/161439369-d24fec48-afe1-4eaf-9827-b30890c74603.png)
 
