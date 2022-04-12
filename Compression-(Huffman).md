@@ -1,6 +1,5 @@
-### 1. Codage de huffman
+## 1. Codage de huffman
 
-***
 Give the Huffman coding only with **huffman.cpp**
 
     Text : 116848 bits huffman 1096 bits
@@ -9,10 +8,8 @@ Give the Huffman coding only with **huffman.cpp**
 
  
 
---------------------------------------------------
-### 2. Huffman file
+## 2. Huffman file
 
-***
 
 _with **huffmanbin.cpp**_
 ```c++
@@ -24,19 +21,17 @@ You can change the **name** of the file.
 
 Compress fast file between 10ko and 200ko any type of files !!!!
 
-----------------------------------------------------
+
 ## 3. Compression /Decompression library 🔢 
 
-***
+
 
 Use **Huffmanusedll.cpp** to see an example how to use the _**dll huffmandll.dll**_
 
 Change the path in the file for the include od Huffmanlibrary.h or for the pragmalib directive
 
----------------------------------------------------
-## 4. Build the dll 👍 
 
-***
+## 4. Build the dll 👍 
 
 You can use the dll in the **repository** or
 
