@@ -1,12 +1,13 @@
 ### 1. Codage de huffman
 
 ***
+Give the Huffman coding only with **huffman.cpp**
 
     Text : 116848 bits huffman 1096 bits
 
      soit 99.062% compression
 
- with **huffman.cpp**
+ 
 
 --------------------------------------------------
 ### 2. Huffman file
