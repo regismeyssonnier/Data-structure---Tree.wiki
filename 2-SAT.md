@@ -5,7 +5,7 @@
     (bvna)^(navnb)^(avc)^(nbvnc)^(avd) == (x2 ∨ ¬x1)∧(¬x1 ∨ ¬x2)∧(x1 ∨ x3)∧(¬x2 ∨ ¬x3)∧(x1 ∨ x4)
 
 ```
-The letter are numbered,  1 to n =  negative n to 2*n positive term.
+The letter are numbered,  1 to n =  _**negative**_ n to 2*n _**positive term**_.
 
 In SAT with 4 variables :
 ```c++
@@ -61,7 +61,7 @@ This the _**strongly connected components**_ of the graph 💯
 ```
 ## 4. 🧾 Final result:
 
-This the output verified by 2 methods 👍 
+This the output verified by _**2 methods**_ 👍 
 ```c++
     TRUE
 
