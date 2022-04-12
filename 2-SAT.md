@@ -39,7 +39,7 @@ This is the **graph** represented in an _**adjacency list**_.
 
 ## 3. 🍇  Strongly connected components
 
-This the _**strongly connected components**_ of the graph 💯 
+This the _**strongly connected components**_ of the graph 💯 and the value 🍡 of the variable of the SAT problem.
 ```c++
     8
 
