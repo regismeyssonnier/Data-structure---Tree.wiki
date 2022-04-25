@@ -10,8 +10,8 @@ This file sort an **array** and find a **median** between an **interval** and co
 
 For the array [20, 10, 30, 40, 50] and d = 3 the **common ratio**. 
 
-You find the **median** of the 3 first element 20 10 30, **sort** them with the **hashmap** who counts the ***frequency of the number***, and 
+You find the **median** of the 3 first element 20 10 30, **sort** them with the **hashmap** who counts the ***frequency of the number***, 
 
-search the **median 20**. Compare with the **value 40** out of the **interval** if the median is 2 times better than the value ***40(40 >= 20 x 2)*** and count it. 
+and search the **median 20**. Compare with the **value 40** out of the **interval** if the median is 2 times better than the 
 
-Repeat this processus until the end.
+value ***40(40 >= 20 x 2)*** and count it. Repeat this processus until the end.
