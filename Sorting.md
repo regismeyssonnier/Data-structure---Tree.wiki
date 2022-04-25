@@ -12,6 +12,6 @@ For the array [20, 10, 30, 40, 50] and d = 3 the **common ratio**.
 
 You find the **median** of the 3 first element 20 10 30, **sort** them with the **hashmap** who counts the ***frequency of the number***, and 
 
-search the **median 20**. Compare with the **value 40** out of the **interval**
+search the **median 20**. Compare with the **value 40** out of the **interval** if the median is 2 times better than the value ***40(40 >= 20 x 2)*** and count it. 
 
-if the median is 2 times better than the value ***40(40 >= 20 x 2)***. Repeat this processus until the end.
+Repeat this processus until the end.
